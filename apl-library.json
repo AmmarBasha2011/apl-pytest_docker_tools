@@ -3,7 +3,7 @@
  "package": "pytest_docker_tools",
  "version": "1.0.0",
  "title": "مكتبة pytest_docker_tools للغة APL",
- "description": "مكتبة pytest_docker_tools للغة APL. كلمات عربية للغة APL تلف حزمة pytest_docker_tools.",
+ "description": "اختبارات تكامل مع Docker بأسماء عربية: الحاويات والبناء.",
  "entry": "pytest_docker_tools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
